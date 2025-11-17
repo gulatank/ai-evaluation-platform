@@ -17,5 +17,7 @@ ENV/
 test_result.json
 test_results.json
 end_to_end_result.json
+batch_results*.json
+batch_results*.csv
 *.json.bak
 

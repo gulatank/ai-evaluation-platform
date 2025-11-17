@@ -1,0 +1,41 @@
+{
+  "test_cases": [
+    {
+      "test_case_id": "tc_001",
+      "prompt": "What is a Roth IRA?",
+      "golden_answer": "A Roth IRA is a type of individual retirement account that allows you to contribute after-tax dollars. The money grows tax-free, and qualified withdrawals in retirement are also tax-free. Unlike traditional IRAs, Roth IRAs have no required minimum distributions (RMDs) and offer more flexibility for early withdrawals of contributions.",
+      "persona": "financial_planner",
+      "context": {},
+      "metadata": {
+        "category": "retirement_accounts",
+        "difficulty": "basic"
+      }
+    },
+    {
+      "test_case_id": "tc_002",
+      "prompt": "I make $75,000 per year. How much should I contribute to my 401(k)?",
+      "golden_answer": "For someone earning $75,000 per year, I recommend contributing at least enough to maximize your employer match (typically 3-6% of salary, which would be $2,250-$4,500). Ideally, aim to contribute 10-15% of your income ($7,500-$11,250 annually) to build a strong retirement fund. The 2024 contribution limit is $23,000, so you have room to increase contributions if possible.",
+      "persona": "financial_planner",
+      "context": {
+        "user_income": 75000,
+        "age": 32
+      },
+      "metadata": {
+        "category": "retirement_planning",
+        "difficulty": "intermediate"
+      }
+    },
+    {
+      "test_case_id": "tc_003",
+      "prompt": "What are the tax benefits of contributing to a traditional IRA?",
+      "golden_answer": "Contributing to a traditional IRA provides several tax benefits: 1) Contributions may be tax-deductible, reducing your taxable income for the year. 2) The money grows tax-deferred, meaning you don't pay taxes on earnings until withdrawal. 3) You may be in a lower tax bracket in retirement, resulting in overall tax savings. However, withdrawals in retirement are taxed as ordinary income.",
+      "persona": "tax_manager",
+      "context": {},
+      "metadata": {
+        "category": "tax_planning",
+        "difficulty": "intermediate"
+      }
+    }
+  ]
+}
+

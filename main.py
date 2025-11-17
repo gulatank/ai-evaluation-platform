@@ -6,6 +6,7 @@ import uuid
 from core.eval_engine import EvaluationEngine
 from core.agentic_generator import AgenticGenerator
 from core.models import EvaluationResult, AgenticOutput
+from api.batch_routes import router as batch_router
 
 app = FastAPI(title="AI Agentic Output Evaluation Platform", version="1.0.0")
 
@@ -21,6 +22,9 @@ app.add_middleware(
 # Initialize engines
 eval_engine = EvaluationEngine()
 agentic_generator = AgenticGenerator()
+
+# Include batch evaluation routes
+app.include_router(batch_router)
 
 
 class GenerateRequest(BaseModel):

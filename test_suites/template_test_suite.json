@@ -1,0 +1,115 @@
+{
+    "test_cases": [
+      {
+        "test_case_id": "tc_001",
+        "prompt": "Plan a 5-day Tokyo itinerary that maximizes cultural experiences and local cuisine. Include a day-by-day schedule, travel logistics, ticket booking links, and alternative plans in case of bad weather.",
+        "golden_answer": "Day 1: Asakusa and Sensō-ji Temple (morning), Nakamise Street shopping (afternoon), Sumida River cruise (evening). Alternative indoor: Edo-Tokyo Museum. Day 2: Tsukiji Outer Market (breakfast), Ginza district (shopping), Kabuki-za theater (evening). Day 3: Meiji Shrine (morning), Harajuku street exploration, Shibuya Crossing and Hachiko statue. Day 4: Ueno Park and Zoo (morning), Ameyoko Market (afternoon), Tokyo National Museum (optional indoor). Day 5: Odaiba (teamLab Borderless, Palette Town), evening Tokyo Bay dinner cruise. Logistics: Use Suica card for public transport; purchase tickets online for museums and attractions to skip lines. Always have indoor alternatives for rainy days.",
+        "persona": "tourist",
+        "context": {},
+        "metadata": {
+          "category": "travel_planning",
+          "difficulty": "intermediate"
+        }
+      },
+      {
+        "test_case_id": "tc_002",
+        "prompt": "Create a step-by-step launch plan for a seed-stage AI startup, including market research tasks, competitor analysis, investor outreach emails, and key metrics to track. Prioritize tasks by impact and time-sensitivity.",
+        "golden_answer": "Step 1: Conduct market research to identify pain points and target audience. Step 2: Perform competitor analysis, documenting differentiators. Step 3: Draft investor pitch deck, highlighting problem, solution, team, market size, and traction plan. Step 4: Identify potential investors and craft personalized outreach emails. Step 5: Define key performance indicators (KPIs) such as user acquisition cost, retention, and revenue projections. Step 6: Launch MVP for feedback and iterate. Prioritize high-impact, low-effort tasks first, like competitor benchmarking and MVP testing.",
+        "persona": "startup_founder",
+        "context": {},
+        "metadata": {
+          "category": "business_strategy",
+          "difficulty": "advanced"
+        }
+      },
+      {
+        "test_case_id": "tc_003",
+        "prompt": "Compile a structured research outline on the economic, political, and social factors leading to the Hundred Years’ War. Include references, summaries of primary sources, and suggestions for additional research tasks.",
+        "golden_answer": "I. Introduction: Overview of the Hundred Years’ War. II. Economic factors: trade disputes, taxation conflicts, and land claims; reference: medieval tax records, trade logs. III. Political factors: English and French monarchic rivalries, succession crises; primary sources: Treaty of Brétigny, royal charters. IV. Social factors: feudal obligations, peasant unrest, and nationalism; primary chronicles: Froissart’s Chronicles. V. Suggested research tasks: Compare regional archives for differing perspectives, analyze economic impacts on peasantry, map battles geographically. Each section should cite sources and summarize key insights.",
+        "persona": "college_student",
+        "context": {},
+        "metadata": {
+          "category": "academic_research",
+          "difficulty": "advanced"
+        }
+      },
+      {
+        "test_case_id": "tc_004",
+        "prompt": "Design a hybrid 2-day corporate retreat agenda for 50 employees. Include session schedules, speaker coordination, interactive activities, and automated reminders. Identify potential bottlenecks and propose contingency plans.",
+        "golden_answer": "Day 1 Morning: Welcome & Icebreaker (30 min), Keynote speaker (1 hr), Coffee break (15 min), Team-building activity (1.5 hr). Afternoon: Workshop sessions (2 hr), Lunch (1 hr), Virtual breakout for remote employees (1 hr), Networking session (45 min). Day 2 Morning: Strategy session (2 hr), Panel discussion (1 hr), Coffee break (15 min). Afternoon: Group challenge (1.5 hr), Closing ceremony & awards (1 hr), Feedback collection (30 min). Coordination: Assign dedicated session leads, schedule automated email reminders, ensure tech support for hybrid setup. Contingencies: Prepare backup indoor venues, pre-record sessions for connectivity issues, have flexible time blocks to absorb delays.",
+        "persona": "event_organizer",
+        "context": {},
+        "metadata": {
+          "category": "corporate_planning",
+          "difficulty": "advanced"
+        }
+      },
+      {
+        "test_case_id": "tc_005",
+        "prompt": "Generate individualized 4-week workout and nutrition plans for 50 clients with varying goals. Include automated weekly progress tracking, reminders, and adaptive plan updates based on performance data.",
+        "golden_answer": "Step 1: Segment clients by goals: weight loss, muscle gain, endurance. Step 2: Create tailored weekly workout schedules, mixing cardio, strength, and flexibility. Step 3: Develop nutrition plans matching caloric needs and dietary restrictions. Step 4: Implement automated tracking via spreadsheet or app; include progress metrics (weight, reps, cardio time). Step 5: Set automated reminders for workouts and meal prep. Step 6: Weekly review: adjust workouts and nutrition based on performance trends, injuries, or feedback. Step 7: Provide motivational tips and alternative exercises if goals are not met.",
+        "persona": "fitness_coach",
+        "context": {},
+        "metadata": {
+          "category": "health_and_fitness",
+          "difficulty": "advanced"
+        }
+      },
+      {
+        "test_case_id": "tc_006",
+        "prompt": "Create a multi-platform 2-week social media campaign plan. Assign post types, schedule posts, identify influencers to engage, generate content drafts, and suggest analytics metrics for performance evaluation.",
+        "golden_answer": "Week 1: Instagram posts (3x/week) showcasing product features, short videos, influencer collaborations; Twitter: daily updates, polls; LinkedIn: 2 professional posts. Week 2: Continue engagement posts, announce promotions, share user-generated content. Assign tasks: content creation, scheduling, influencer outreach. Draft captions and hashtags. Metrics: engagement rate, click-through rate, follower growth, conversion. Schedule automated posting via management tools. Adjust strategy mid-campaign based on analytics feedback.",
+        "persona": "social_media_manager",
+        "context": {},
+        "metadata": {
+          "category": "marketing_strategy",
+          "difficulty": "advanced"
+        }
+      },
+      {
+        "test_case_id": "tc_007",
+        "prompt": "Design a phased 6-month plan to reduce a city’s carbon footprint. Include steps for energy audits, stakeholder outreach, public education campaigns, and automated tracking of KPIs. Prioritize tasks for maximum impact.",
+        "golden_answer": "Phase 1 (Month 1-2): Conduct city-wide energy audits; identify high-consumption areas. Phase 2 (Month 2-3): Stakeholder engagement (businesses, schools, government). Phase 3 (Month 3-4): Launch public awareness campaigns (social media, workshops, incentives for sustainable practices). Phase 4 (Month 4-6): Implement renewable energy projects, expand public transport initiatives, incentivize energy-efficient buildings. KPIs: energy consumption per capita, carbon emissions reductions, participation in programs. Prioritize high-impact areas like transportation and industrial energy use. Review data monthly and adjust initiatives.",
+        "persona": "environmental_consultant",
+        "context": {},
+        "metadata": {
+          "category": "policy_planning",
+          "difficulty": "advanced"
+        }
+      },
+      {
+        "test_case_id": "tc_008",
+        "prompt": "Develop a full project roadmap for building a mobile app. Break down tasks into design, backend, frontend, and testing. Assign priorities, dependencies, and potential automation scripts for repetitive tasks.",
+        "golden_answer": "Step 1: Requirement gathering & user stories. Step 2: UI/UX design mockups. Step 3: Backend architecture & database setup. Step 4: Frontend development (React Native). Step 5: API integrations and testing stubs. Step 6: QA testing & bug tracking. Step 7: Deployment & CI/CD automation. Step 8: Post-launch monitoring & updates. Prioritize critical-path tasks first (requirements, backend, API), automate repetitive scripts for builds, tests, and deployment notifications. Include dependencies: frontend relies on API endpoints, QA waits for integration completion.",
+        "persona": "software_project_manager",
+        "context": {},
+        "metadata": {
+          "category": "software_development",
+          "difficulty": "advanced"
+        }
+      },
+      {
+        "test_case_id": "tc_009",
+        "prompt": "Create a week-long activity and meal plan for 3 kids with different ages and interests. Include backup indoor/outdoor options, reminders for tasks, and suggestions for optimizing time management.",
+        "golden_answer": "Day 1: Outdoor morning park activity, indoor craft session afternoon; meals: breakfast (pancakes), lunch (sandwiches), dinner (pasta). Day 2: Science museum visit, movie afternoon; meals: oatmeal, salad, chicken stir-fry. Day 3: Sports day, board games; meals: eggs, wraps, veggie tacos. Include reminders: snack breaks, homework slots. Backup indoor options: arts/crafts, educational videos. Optimize: stagger activities by age, rotate responsibilities, prep meals in advance. Repeat pattern with variety for remaining days.",
+        "persona": "parent",
+        "context": {},
+        "metadata": {
+          "category": "family_planning",
+          "difficulty": "intermediate"
+        }
+      },
+      {
+        "test_case_id": "tc_010",
+        "prompt": "Plan a 3-month content development schedule for writing, editing, and publishing 3 short stories. Include deadlines, research tasks, world-building steps, and marketing prep. Suggest delegation of minor tasks to assistants or AI tools.",
+        "golden_answer": "Month 1: Research & world-building for all stories; assign minor research tasks to AI tools (character traits, background info). Month 2: Writing first drafts; editing assistance from AI grammar checkers; internal peer review. Month 3: Final edits, formatting, cover art creation, marketing prep (social media teasers, newsletter content). Deadlines: story 1 (end of week 4), story 2 (week 8), story 3 (week 12). Delegate repetitive tasks: research summaries, grammar checks, formatting to AI; schedule automated reminders for deadlines.",
+        "persona": "writer",
+        "context": {},
+        "metadata": {
+          "category": "creative_writing",
+          "difficulty": "advanced"
+        }
+      }
+    ]
+  }
+  
