@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Test results and temporary files
+test_result.json
+test_results.json
+end_to_end_result.json
+*.json.bak
+
